@@ -392,13 +392,13 @@ The following graphs illustrate the training performance of the Artificial Neura
 
 This graph shows how the model's accuracy changes during training and validation.
 
-![Accuracy Curve](images/accuracy_curve.png)
+![Accuracy Curve]([images/accuracy_curve.png](https://i.ibb.co/nNXwx5dc/Accuracy.png))
 
 ### 2. Loss Curve
 
 This graph illustrates how the training and validation loss change over multiple epochs.
 
-![Loss Curve](images/loss_curve.png)
+![Loss Curve]([images/loss_curve.png](https://i.ibb.co/nNXwx5dc/Accuracy.png))
 
 <p align="center">
   <a href="https://imgbb.com/"><img src="https://i.ibb.co/nNXwx5dc/Accuracy.png" alt="Accuracy" border="0"></a>
