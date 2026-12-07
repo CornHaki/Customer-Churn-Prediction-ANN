@@ -384,10 +384,28 @@ The training history also provides:
 
 ---
 
+## 📊 Model Training Performance
+
+The following graphs illustrate the training performance of the Artificial Neural Network (ANN) model over multiple epochs.
+
+### 1. Accuracy Curve
+
+This graph shows how the model's accuracy changes during training and validation.
+
+![Accuracy Curve](images/accuracy_curve.png)
+
+### 2. Loss Curve
+
+This graph illustrates how the training and validation loss change over multiple epochs.
+
+![Loss Curve](images/loss_curve.png)
+
 <p align="center">
   <a href="https://imgbb.com/"><img src="https://i.ibb.co/nNXwx5dc/Accuracy.png" alt="Accuracy" border="0"></a>
   <a href="https://imgbb.com/"><img src="https://i.ibb.co/nNXwx5dc/Accuracy.png" alt="Accuracy" border="0"></a>
 </p>
+
+---
 
 ## 📁 Project Structure
 
