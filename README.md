@@ -411,7 +411,7 @@ The accuracy curve displays how training and validation accuracy change across e
 
 It helps monitor the model's classification performance during training.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/nNXwx5dc/Accuracy.png" alt="Accuracy" border="0"></a>
+<img src="https://i.ibb.co/nNXwx5dc/Accuracy.png" alt="Accuracy" border="0">
 
 ### 2. Training and Validation Loss
 
@@ -419,7 +419,7 @@ The loss curve illustrates how training and validation loss change throughout th
 
 It helps observe whether the model is learning effectively and identify possible overfitting or underfitting.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/twqzzSVx/Loss.png" alt="Loss" border="0"></a>
+<img src="https://i.ibb.co/twqzzSVx/Loss.png" alt="Loss" border="0">
 
 > **Note:** Place your actual graph images inside the `images` folder using the filenames `accuracy_curve.png` and `loss_curve.png`. Update the paths above if your filenames are different.
 
