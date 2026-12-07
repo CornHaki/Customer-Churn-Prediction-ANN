@@ -508,11 +508,11 @@ Some possible improvements for future versions include:
 
 ## 🎓 Learning Outcome
 
-This project provides practical experience in applying Deep Learning concepts to a real-world business problem.
+- This project provides practical experience in applying Deep Learning concepts to a real-world business problem.
 
-It helped develop an understanding of how customer data is transformed into a format suitable for neural networks, how an ANN learns through training, and how its predictions can be evaluated using unseen data.
+- It helped develop an understanding of how customer data is transformed into a format suitable for neural networks, how an ANN learns through training, and how its predictions can be evaluated using unseen data.
 
-It also demonstrates the importance of data preprocessing, feature scaling, activation functions, loss functions, and optimization algorithms in building a neural network.
+- It also demonstrates the importance of data preprocessing, feature scaling, activation functions, loss functions, and optimization algorithms in building a neural network.
 
 ---
 
@@ -520,7 +520,7 @@ It also demonstrates the importance of data preprocessing, feature scaling, acti
 
 **Dimpal Baishya**
 
-MCA Student | Aspiring Machine Learning Engineer
+MCA Student
 
 - GitHub: [CornHaki](https://github.com/CornHaki)
 - LinkedIn: [Dimpal Baishya](https://www.linkedin.com/in/dimpalbaishya/)
