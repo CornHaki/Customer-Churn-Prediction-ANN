@@ -1,33 +1,29 @@
-# 💳 Customer Churn Prediction Using Artificial Neural Networks (ANN)
+# 💳 Credit Card Customer Churn Prediction Using Artificial Neural Networks (ANN)
 
 <p align="center">
   <b>A Deep Learning Project for Predicting Bank Customer Churn</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.13-blue?logo=python" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-ANN-orange" />
-  <img src="https://img.shields.io/badge/TensorFlow-Keras-FF6F00?logo=tensorflow" />
-  <img src="https://img.shields.io/badge/Status-Completed-success" />
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/Deep%20Learning-ANN-orange" alt="Deep Learning">
+  <img src="https://img.shields.io/badge/TensorFlow-Keras-FF6F00?logo=tensorflow" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Status-Completed-success" alt="Status">
 </p>
 
 ## 📌 Project Overview
 
-Customer retention is one of the major challenges faced by banking institutions. Losing existing customers can affect revenue, profitability, and long-term business growth.
+Customer churn is one of the major challenges faced by banking institutions. Losing existing customers can negatively affect revenue, profitability, and long-term business growth.
 
-This project focuses on developing a **Customer Churn Prediction model using an Artificial Neural Network (ANN)** to identify whether a bank customer is likely to leave the bank or continue using its services.
+This project focuses on developing an **Artificial Neural Network (ANN)** using **TensorFlow and Keras** to predict whether a bank's credit card customer is likely to leave the bank or continue using its services.
 
 The model learns patterns from historical customer information, including credit scores, age, geographical location, account balance, product usage, and other banking-related attributes.
 
-Using Deep Learning techniques with TensorFlow and Keras, the project demonstrates how an ANN can be applied to a real-world binary classification problem.
-
-The primary objective is to understand the complete workflow of building a neural network, starting from data exploration and preprocessing to model training, prediction, and performance evaluation.
-
----
+This project demonstrates an end-to-end Deep Learning workflow, starting from data exploration and preprocessing to neural network development, training, prediction, and performance evaluation.
 
 ## 🎯 Project Objectives
 
-- Understand and explore customer-related banking data.
+- Explore and understand customer-related banking data.
 - Perform data cleaning and preprocessing.
 - Convert categorical features into numerical representations using One-Hot Encoding.
 - Split the dataset into training and testing subsets.
@@ -35,21 +31,40 @@ The primary objective is to understand the complete workflow of building a neura
 - Build an Artificial Neural Network using TensorFlow and Keras.
 - Train the neural network using the Adam optimizer.
 - Predict customer churn probabilities.
-- Convert predicted probabilities into binary class labels using a threshold.
+- Convert predicted probabilities into binary class labels.
 - Evaluate the model using classification accuracy.
 - Visualize training and validation performance.
 
+## 📑 Table of Contents
+
+- [Dataset Overview](#-dataset-overview)
+- [Technologies Used](#-technologies-and-libraries-used)
+- [Project Workflow](#️-project-workflow)
+- [ANN Architecture](#-artificial-neural-network-architecture)
+- [Model Training](#-model-training)
+- [Making Predictions](#-making-predictions)
+- [Model Evaluation](#-model-evaluation)
+- [Training Performance Visualization](#-training-performance-visualization)
+- [Project Structure](#-project-structure)
+- [Getting Started](#-getting-started)
+- [Key Concepts Learned](#-key-concepts-learned)
+- [Future Improvements](#-future-improvements)
+- [Learning Outcomes](#-learning-outcomes)
+- [Author](#-author)
+
 ---
 
-## 📂 Dataset Information
+## 📊 Dataset Overview
 
 The project uses the **Credit Card Customer Churn Prediction** dataset available on Kaggle.
 
-**Dataset:** Credit Card Customer Churn Prediction
-
-**Source:** [Kaggle Dataset](https://www.kaggle.com/datasets/rjmanoj/credit-card-customer-churn-prediction)
-
-The dataset contains information about 10,000 bank customers and 14 original columns.
+- **Dataset:** Credit Card Customer Churn Prediction
+- **Source:** [Kaggle Dataset](https://www.kaggle.com/datasets/rjmanoj/credit-card-customer-churn-prediction)
+- **File Name:** `Churn_Modelling.csv`
+- **Total Records:** 10,000
+- **Original Columns:** 14
+- **Missing Values:** 0
+- **Duplicate Rows:** 0
 
 ### Dataset Features
 
@@ -62,28 +77,45 @@ The dataset contains information about 10,000 bank customers and 14 original col
 | Geography | Customer's geographical location |
 | Gender | Gender of the customer |
 | Age | Age of the customer |
-| Tenure | Number of years the customer has been associated with the bank |
-| Balance | Account balance |
+| Tenure | Number of years associated with the bank |
+| Balance | Customer's account balance |
 | NumOfProducts | Number of bank products used |
 | HasCrCard | Whether the customer has a credit card |
 | IsActiveMember | Whether the customer is an active member |
 | EstimatedSalary | Estimated salary of the customer |
 | Exited | Target variable indicating whether the customer left the bank |
 
-### Target Variable
+### Target Variable Distribution
 
-The target column is `Exited`.
+The target column is `Exited`, making this a binary classification problem.
 
 - `0` → Customer stays with the bank.
 - `1` → Customer leaves the bank (churn).
 
 The original dataset contains:
 
-- Total customers: 10,000
-- Customers who stayed: 7,963
-- Customers who exited: 2,037
+| Category | Count | Percentage |
+|---|---:|---:|
+| Stayed (0) | 7,963 | 79.63% |
+| Churned (1) | 2,037 | 20.37% |
+| **Total** | **10,000** | **100%** |
 
-This makes the task a binary classification problem.
+### Categorical Feature Distribution
+
+**Geography**
+
+| Category | Customers |
+|---|---:|
+| France | 5,014 |
+| Germany | 2,509 |
+| Spain | 2,477 |
+
+**Gender**
+
+| Category | Customers |
+|---|---:|
+| Male | 5,457 |
+| Female | 4,543 |
 
 ---
 
@@ -95,7 +127,7 @@ This makes the task a binary classification problem.
 | NumPy | Numerical computations |
 | Pandas | Data manipulation and analysis |
 | Matplotlib | Data visualization |
-| Scikit-learn | Data preprocessing, splitting, and evaluation |
+| Scikit-learn | Data preprocessing, splitting, scaling, and evaluation |
 | TensorFlow | Deep Learning framework |
 | Keras | Building and training the ANN |
 | Jupyter Notebook | Interactive development environment |
@@ -104,7 +136,7 @@ This makes the task a binary classification problem.
 
 ## ⚙️ Project Workflow
 
-The project follows a structured machine learning pipeline.
+The project follows a structured Deep Learning pipeline.
 
 ### 1. Data Loading and Exploration
 
@@ -112,16 +144,15 @@ The dataset is loaded into a Pandas DataFrame.
 
 Initial exploration is performed to understand:
 
-- Dataset dimensions.
-- Column names and data types.
-- Basic information about the dataset.
-- Duplicate records.
+- Dataset dimensions and column names.
+- Data types and basic statistical information.
+- Missing values and duplicate records.
 - Distribution of the target variable.
 - Distribution of categorical features such as Geography and Gender.
 
 ### 2. Data Cleaning
 
-Three columns are removed from the dataset:
+Three non-predictive identifier columns are removed:
 
 - `RowNumber`
 - `CustomerId`
@@ -129,15 +160,13 @@ Three columns are removed from the dataset:
 
 These columns are excluded because they do not provide meaningful predictive information for the churn classification task.
 
-After removing these columns, the dataset contains 11 columns.
+After removing these columns, the dataset contains 11 columns, including the target variable.
 
 ### 3. One-Hot Encoding
 
-Machine learning models require numerical input.
+Machine learning models require numerical input. However, the dataset contains categorical features such as `Geography` and `Gender`.
 
-However, the dataset contains categorical features such as `Geography` and `Gender`.
-
-To convert these categorical values into numerical representations, One-Hot Encoding is applied using Pandas.
+One-Hot Encoding is applied using Pandas:
 
 ```python
 df = pd.get_dummies(
@@ -149,9 +178,11 @@ df = pd.get_dummies(
 
 The `drop_first=True` parameter removes the first category from each encoded feature to avoid redundant dummy variables.
 
+After encoding, the dataset contains **11 input features** and one target variable.
+
 ### 4. Train-Test Split
 
-The dataset is divided into input features (X) and the target variable (y).
+The dataset is divided into input features (`X`) and the target variable (`y`).
 
 ```python
 X = df.drop(columns=['Exited'])
@@ -160,8 +191,8 @@ y = df['Exited']
 
 The dataset is split into:
 
-- 80% Training Data
-- 20% Testing Data
+- 80% Training Data – 8,000 samples
+- 20% Testing Data – 2,000 samples
 
 ```python
 from sklearn.model_selection import train_test_split
@@ -173,13 +204,13 @@ X_train, X_test, y_train, y_test = train_test_split(
 )
 ```
 
-The training dataset is used to train the neural network, while the testing dataset is used to evaluate its performance on unseen data.
+The training dataset is used to train the neural network, while the testing dataset evaluates its performance on unseen data.
 
 ### 5. Feature Scaling
 
 Feature scaling is performed using `StandardScaler`.
 
-It standardizes the numerical features so that they have approximately:
+It standardizes numerical features so that they have approximately:
 
 - Mean = 0
 - Standard Deviation = 1
@@ -207,18 +238,21 @@ The project uses a **Feedforward Artificial Neural Network (ANN)** built with th
 
 The network consists of:
 
-- One input layer.
-- Two hidden layers.
-- One output layer.
+- One input layer with 11 input features.
+- Two hidden Dense layers with 11 neurons each.
+- One output layer with a single neuron.
 
 ### Model Architecture
 
-| Layer | Number of Neurons | Activation Function |
-|---|---:|---|
-| Input Layer | 11 | ReLU |
-| Hidden Layer 1 | 11 | ReLU |
-| Hidden Layer 2 | 11 | ReLU |
-| Output Layer | 1 | Sigmoid |
+| Layer | Output Shape | Activation | Parameters |
+|---|---|---|---:|
+| Input | `(None, 11)` | — | 0 |
+| Dense (Hidden Layer 1) | `(None, 11)` | ReLU | 132 |
+| Dense (Hidden Layer 2) | `(None, 11)` | ReLU | 132 |
+| Dense (Output Layer) | `(None, 1)` | Sigmoid | 12 |
+| **Total** | | | **276** |
+
+**Total Trainable Parameters: 276**
 
 ### Architecture Explanation
 
@@ -268,17 +302,13 @@ model.compile(
 )
 ```
 
-**Loss Function: Binary Crossentropy**
+### Compilation Configuration
 
-Used to calculate the difference between actual binary labels and predicted probabilities.
-
-**Optimizer: Adam**
-
-An adaptive optimization algorithm that updates the network weights during training to minimize the loss function.
-
-**Evaluation Metric: Accuracy**
-
-Measures the proportion of correctly classified predictions.
+| Component | Purpose |
+|---|---|
+| Loss Function: Binary Crossentropy | Measures the difference between actual labels and predicted probabilities |
+| Optimizer: Adam | Updates network weights to minimize the loss |
+| Evaluation Metric: Accuracy | Measures the proportion of correctly classified predictions |
 
 ---
 
@@ -299,11 +329,12 @@ history = model.fit(
 
 | Parameter | Value |
 |---|---|
-| Epochs | 100 |
-| Validation Split | 20% |
+| Model | Sequential ANN |
 | Optimizer | Adam |
 | Loss Function | Binary Crossentropy |
-| Training Data | 80% of original dataset |
+| Epochs | 100 |
+| Validation Split | 20% of training data |
+| Classification Threshold | 0.5 |
 
 During training:
 
@@ -326,7 +357,7 @@ Since the output layer uses the Sigmoid activation function, each prediction rep
 
 ### Classification Threshold
 
-A threshold of 0.5 is used to convert probabilities into binary predictions.
+A threshold of `0.5` is used to convert probabilities into binary predictions.
 
 ```python
 import numpy as np
@@ -336,73 +367,61 @@ y_pred = np.where(y_log > 0.5, 1, 0)
 
 The classification logic is:
 
-- Probability greater than 0.5 → Customer is predicted to churn (1).
-- Probability less than or equal to 0.5 → Customer is predicted to stay (0).
+- Probability greater than 0.5 → Customer is predicted to churn (`1`).
+- Probability less than or equal to 0.5 → Customer is predicted to stay (`0`).
 
 ---
 
-## 📊 Model Evaluation
+## 📈 Model Evaluation
 
-The model's performance is evaluated using Accuracy Score.
+The model is evaluated on the unseen test dataset containing 2,000 customer records.
 
-```python
-from sklearn.metrics import accuracy_score
+### Evaluation Results
 
-accuracy = accuracy_score(y_test, y_pred)
+| Metric | Accuracy / Loss |
+|---|---:|
+| Training Accuracy (Epoch 100) | 86.78% |
+| Training Loss (Epoch 100) | 0.3196 |
+| Validation Accuracy (Epoch 100) | 85.62% |
+| Validation Loss (Epoch 100) | 0.3504 |
+| **Test Set Accuracy** | **86.10%** |
 
-print("Accuracy:", accuracy)
-```
+The model achieved **86.10% accuracy** on the unseen test dataset.
 
-Accuracy measures how many predictions were correct compared to the total number of predictions.
+### Results and Observations
 
-The notebook also visualizes training and validation loss and accuracy across epochs.
+- The model learned customer churn patterns through the training process.
+- Training and validation accuracy reached similar levels by the final epoch.
+- The test accuracy indicates that the trained ANN correctly classified approximately 86.1% of the test samples.
+- The difference between training and validation performance is relatively small, although further evaluation is required to understand generalization and classification errors fully.
 
-### Training and Validation Loss
-
-The loss graph helps observe how the model's prediction error changes during training.
-
-### Training and Validation Accuracy
-
-The accuracy graph helps monitor how the model's classification performance changes over time.
-
-These visualizations provide insight into the learning behavior of the neural network and can help identify potential overfitting or underfitting.
-
----
-
-## 📈 Results and Observations
-
-The notebook evaluates the trained ANN on the test dataset and calculates its classification accuracy.
-
-The training history also provides:
-
-- Training loss across epochs.
-- Validation loss across epochs.
-- Training accuracy across epochs.
-- Validation accuracy across epochs.
-
-**Note:** The exact test accuracy should be updated here after running the complete notebook. Avoid reporting an estimated or unverified result.
+**Note:** Accuracy alone does not provide a complete picture of performance, particularly because the target classes are imbalanced. Precision, recall, F1-score, and a confusion matrix would provide additional insights.
 
 ---
 
-## 📊 Model Training Performance
+## 📉 Training Performance Visualization
 
-The following graphs illustrate the training performance of the Artificial Neural Network (ANN) model over multiple epochs.
+Matplotlib is used to visualize the model's learning behavior across all 100 epochs.
 
-### 1. Accuracy Curve
+The notebook includes two important visualizations:
 
-This graph shows how the model's accuracy changes during training and validation.
+### 1. Training and Validation Accuracy
 
-<p align="center">
-  <a href="https://imgbb.com/"><img src="https://i.ibb.co/nNXwx5dc/Accuracy.png" alt="Accuracy" border="0"></a>
-</p>
+The accuracy curve displays how training and validation accuracy change across epochs.
 
-### 2. Loss Curve
+It helps monitor the model's classification performance during training.
 
-This graph illustrates how the training and validation loss change over multiple epochs.
+![Training and Validation Accuracy](images/accuracy_curve.png)
 
-<p align="center">
-  <a href="https://imgbb.com/"><img src="https://i.ibb.co/twqzzSVx/Loss.png" alt="Loss" border="0"></a>
-</p>
+### 2. Training and Validation Loss
+
+The loss curve illustrates how training and validation loss change throughout the training process.
+
+It helps observe whether the model is learning effectively and identify possible overfitting or underfitting.
+
+![Training and Validation Loss](images/loss_curve.png)
+
+> **Note:** Place your actual graph images inside the `images` folder using the filenames `accuracy_curve.png` and `loss_curve.png`. Update the paths above if your filenames are different.
 
 ---
 
@@ -411,22 +430,26 @@ This graph illustrates how the training and validation loss change over multiple
 ```text
 Customer-Churn-Prediction-ANN/
 │
+├── images/
+│   ├── accuracy_curve.png
+│   └── loss_curve.png
+│
 ├── customer_churn_prediction.ipynb
 │
 └── README.md
 ```
 
-The Jupyter Notebook contains the complete implementation, including data exploration, preprocessing, ANN construction, model training, prediction, and evaluation.
+The Jupyter Notebook contains the complete implementation, including data exploration, preprocessing, ANN construction, model training, predictions, evaluation, and visualization.
 
 ---
 
-## 💻 How to Run This Project
+## 💻 Getting Started
 
 Follow these steps to run the project locally.
 
 ### Prerequisites
 
-Make sure Python and Jupyter Notebook are installed.
+Make sure Python 3.x and Jupyter Notebook are installed.
 
 ### 1. Clone the Repository
 
@@ -452,9 +475,9 @@ Download the dataset from Kaggle:
 
 [Credit Card Customer Churn Prediction Dataset](https://www.kaggle.com/datasets/rjmanoj/credit-card-customer-churn-prediction)
 
-Place `Churn_Modelling.csv` in an appropriate local directory.
+Place `Churn_Modelling.csv` in the appropriate local directory.
 
-Update the CSV file path in the notebook according to your directory structure.
+Update the CSV file path in the notebook according to your directory structure if necessary.
 
 ### 5. Run Jupyter Notebook
 
@@ -493,26 +516,79 @@ Through this project, the following concepts are explored:
 
 ## 🚧 Future Improvements
 
-Some possible improvements for future versions include:
+Although the ANN achieved 86.10% test accuracy, several improvements can be explored to gain a better understanding of its predictive performance.
 
-- Evaluate the model using Precision, Recall, F1-score, and ROC-AUC.
-- Generate a confusion matrix to analyze classification errors.
-- Experiment with different ANN architectures.
-- Perform hyperparameter tuning.
-- Investigate class imbalance and suitable handling techniques.
-- Experiment with different classification thresholds.
-- Save the trained model for future predictions.
-- Develop a simple web application for interactive customer churn prediction.
+### 1. Detailed Evaluation Metrics
+
+Evaluate the model using:
+
+- Confusion Matrix
+- Precision
+- Recall
+- F1-Score
+- ROC-AUC Score
+
+These metrics can provide a better understanding of how effectively the model identifies customers who are likely to churn.
+
+### 2. Regularization
+
+Introduce techniques such as:
+
+- Dropout layers
+- Early Stopping
+
+These can help reduce overfitting and improve generalization.
+
+### 3. Hyperparameter Tuning
+
+Experiment with different:
+
+- Hidden layer sizes
+- Number of hidden layers
+- Learning rates
+- Batch sizes
+- Classification thresholds
+
+### 4. Class Imbalance Handling
+
+Investigate techniques such as:
+
+- Class Weights
+- Random Oversampling
+- SMOTE (Synthetic Minority Over-sampling Technique)
+
+These methods can help improve the model's ability to identify the minority churn class.
+
+### 5. Model Comparison
+
+Compare the ANN against traditional machine learning algorithms, such as:
+
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- XGBoost
+- LightGBM
+
+This comparison can help determine which approach performs better on structured customer data.
+
+### 6. Model Deployment
+
+Save the trained model and develop a simple web application that allows users to enter customer information and receive churn predictions.
 
 ---
 
-## 🎓 Learning Outcome
+## 🎓 Learning Outcomes
 
-- This project provides practical experience in applying Deep Learning concepts to a real-world business problem.
+This project provides practical experience in applying Deep Learning concepts to a real-world business problem.
 
-- It helped develop an understanding of how customer data is transformed into a format suitable for neural networks, how an ANN learns through training, and how its predictions can be evaluated using unseen data.
+It helped develop an understanding of:
 
-- It also demonstrates the importance of data preprocessing, feature scaling, activation functions, loss functions, and optimization algorithms in building a neural network.
+- How raw customer data is cleaned and transformed into numerical input.
+- Why categorical encoding and feature scaling are important.
+- How an Artificial Neural Network learns patterns through training.
+- How activation functions, loss functions, and optimizers contribute to neural network learning.
+- How predicted probabilities are converted into binary classifications.
+- How training, validation, and testing performance are evaluated.
 
 ---
 
@@ -520,7 +596,7 @@ Some possible improvements for future versions include:
 
 **Dimpal Baishya**
 
-MCA Student
+MCA Student | Aspiring Machine Learning Engineer
 
 - GitHub: [CornHaki](https://github.com/CornHaki)
 - LinkedIn: [Dimpal Baishya](https://www.linkedin.com/in/dimpalbaishya/)
