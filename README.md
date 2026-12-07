@@ -411,7 +411,7 @@ The accuracy curve displays how training and validation accuracy change across e
 
 It helps monitor the model's classification performance during training.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/twqzzSVx/Accuracy.png" alt="Loss" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/nNXwx5dc/Accuracy.png" alt="Accuracy" border="0"></a>
 
 ### 2. Training and Validation Loss
 
