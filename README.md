@@ -385,8 +385,8 @@ The training history also provides:
 ---
 
 <p align="center">
-  <img src="https://ibb.co/HfcK5kwz" width="48%" alt="Accuracy Curve">
-  <img src="https://ibb.co/HfcK5kwz" width="48%" alt="Loss Curve">
+  <a href="https://imgbb.com/"><img src="https://i.ibb.co/nNXwx5dc/Accuracy.png" alt="Accuracy" border="0"></a>
+  <a href="https://imgbb.com/"><img src="https://i.ibb.co/nNXwx5dc/Accuracy.png" alt="Accuracy" border="0"></a>
 </p>
 
 ## 📁 Project Structure
